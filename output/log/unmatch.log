@@ -3,6 +3,7 @@ Ando TV (1080p),http://play.kankanlive.com/live/1711956137852982.m3u8
 Angel TV Chinese (720p),https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
 Anhui TV (1080p),https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 Anshun Comprehensive News Channel,https://hplayer1.juyun.tv/camera/154379194.m3u8
+Arirang TV (1080p),http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 BabyFirst (720p),https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 Baicheng TV [Geo-blocked],https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 Beautiful Life TV (720p),https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
@@ -54,6 +55,7 @@ Close-Up China (1080p),https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc
 CND Film Discovery Channel (576p),http://125.210.152.18:9090/live/FXZL_750.m3u8
 CND Film Middle School Channel,http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 CreaTV Channel 15 (720p),https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
+CTi Entertainment,http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 CTi Variety (720p),http://23.237.10.66:16372
 CTS (1080p),rtmp://59.124.75.138:1935/sat/tv111
 CTS News [Geo-blocked],http://seb.sason.top/sc/hsxw_fhd.m3u8
@@ -69,7 +71,9 @@ Dragon TV International,https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fd
 Dunhuang TV (1080p),http://117.156.28.119/270000001111/1110000028/index.m3u8
 EBC Financial News (1080p) [Not 24/7],http://seb.sason.top/sc/dscjxw_fhd.m3u8
 EBC Foreign Movie,http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+EBC Movie,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
 EBC News (1080p) [Not 24/7],http://seb.sason.top/sc/dsxw_fhd.m3u8
+EBC Variety,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 Fengshang Shopping Channel (1080p),http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
 FTV (Taiwan) (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=ms
 FTV One (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=dy
@@ -138,6 +142,8 @@ meWATCH LIVE 1 (1080p),https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3
 Nanchang News & Generalist Channel,https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8
 Nei Monggol TV 2 Mongolian Culture Channel,http://1.24.190.98:10080/hls/40/index.m3u8
 Ningxia Satellite Channel (576p),http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8
+now Baogu Movies,http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+now Chinese Drama Channel,http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
 NTD TV (1080p),https://ntd02.akamaized.net/HD-NY/index.m3u8
 NTD TV West (720p),https://ntd02.akamaized.net/HD-LA/index.m3u8
 NTD TV Asia-Pacific,https://live.ntdtv.com/aplive200/playlist.m3u8
@@ -189,7 +195,12 @@ TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
 TV BRICS Chinese (1080p),https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 TVBS News [Geo-blocked],http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 TVBS-Asia (1080p),http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+Videoland Drama,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+Videoland Max TV,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+Videoland Movie,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+Videoland Sports,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
 ViuTV (1080i),http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+ViuTVsix,http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
 VoA TV China (1080p),https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 WCETV Digital Channel 31.8,https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
 WXTV (480p),https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
